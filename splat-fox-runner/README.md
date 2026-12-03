@@ -10,7 +10,7 @@
 
 ## How it is drawn
 
-It uses the same idea as [splat-pixel-temple](../splat-pixel-temple), with its own copy of the code. Nothing is a sprite. Each frame about 3,000 anisotropic 3D Gaussians are stamped from a handful of prebuilt models (gate, cedar, lantern, box, rope, ground tile), lit by point lights (the fox, the flames, the lanterns), fogged, projected to 2D ellipses, blended back to front at 256×160, and snapped to a 40-colour palette with Bayer dithering. The winding, rolling path is a bend applied in camera space; the world itself is a straight line.
+It uses the same idea as [splat-pixel-temple](../splat-pixel-temple), with its own copy of the code. Nothing is a sprite. Each frame about 7,500 anisotropic 3D Gaussians are stamped from a handful of prebuilt models (gate, cedar, lantern, box, rope, ground tile; trees and paving have a cheaper copy for the distance). Long shapes such as gate pillars and beams are runs of stretched splats that overlap far enough for the outline to come out straight. The splats are then lit by point lights (the fox, the flames, the lanterns), fogged, projected to 2D ellipses, blended back to front at 256×160, and snapped to a 40-colour palette with Bayer dithering. The winding, rolling path is a bend applied in camera space; the world itself is a straight line.
 
 ## Running it
 
