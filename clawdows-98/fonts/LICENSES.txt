@@ -1,0 +1,17 @@
+The fonts in this folder
+========================
+
+ms-sans-serif.woff2, ms-sans-serif-bold.woff2
+  "MS Sans Serif" by lou, https://fontstruct.com/fontstructions/show/1384746
+  CC BY-SA 3.0, http://creativecommons.org/licenses/by-sa/3.0/
+  Changed: rebuilt on an exact 11px grid, with missing punctuation, umlauts,
+  accents and symbols added by ../tools/build-fonts.py. The changed files are
+  under the same licence.
+
+ibm-vga-8x16.woff
+  "Web437 IBM VGA 8x16" from the Ultimate Oldschool PC Font Pack v2.2 by VileR,
+  https://int10h.org/oldschool-pc-fonts/
+  CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+
+fixedsys.woff
+  "Fixedsys Excelsior 3.01" by Darien Valentine, released into the public domain

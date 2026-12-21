@@ -6,6 +6,7 @@ A home for small projects made with Claude: experiments, toys, one-off tools, ge
 
 | Folder | What it is |
 | --- | --- |
+| [clawdows-98](clawdows-98) | A Windows 98-style desktop in the browser, with working games, Paint, a DOS prompt, dial-up Internet and a crab |
 | [glass-tower-hymn](glass-tower-hymn) | An orchestral instrumental in the style of the Ar tonelico II and Umineko openings, synthesized from scratch in JavaScript |
 | [heart-sutra-music-video](heart-sutra-music-video) | A watercolour inkblot music video for a Heart Sutra song, painted live by WebGL shaders, with the lyrics brushed on in Japanese and Devanagari calligraphy |
 | [historical-factory-sim](historical-factory-sim) | A stylised 3D simulation of a fictional 1913 Coventry cycle works, accurate down to the carbon copies, pay tins and railway consignment notes |
